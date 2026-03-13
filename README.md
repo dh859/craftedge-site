@@ -21,7 +21,7 @@ npm install
 npm start
 ```
 
-The site will open at **http://localhost:3000** automatically.
+The site will open at (https://animatebottle.netlify.app/)
 
 ---
 
